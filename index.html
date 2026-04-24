@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Redirecting...</title>
+<script>
+  // Catch Supabase auth tokens at root and forward to the app
+  var hash = window.location.hash;
+  var search = window.location.search;
+  var target = 'https://beachsideep.github.io/exerciseprogram';
+  if (hash) {
+    window.location.replace(target + hash);
+  } else if (search) {
+    window.location.replace(target + search);
+  } else {
+    window.location.replace(target);
+  }
+</script>
+</head>
+<body>
+  <p style="font-family:sans-serif;text-align:center;margin-top:40px;color:#666">Redirecting to your program...</p>
+</body>
+</html>
